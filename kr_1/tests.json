@@ -1,0 +1,46 @@
+{
+  "class": "Calculator",
+  "tests": [
+    {
+      "name": "add 2+3",
+      "function": "add",
+      "params": [ 2, 3 ],
+      "expected": 5
+    },
+    {
+      "name": "add -10+5",
+      "function": "add",
+      "params": [ -10, 5 ],
+      "expected": -5
+    },
+    {
+      "name": "divide 10/4",
+      "function": "divide",
+      "params": [ 10, 4 ],
+      "expected": 2.5,
+      "tolerance": 1e-9
+    },
+    {
+      "name": "div by zero",
+      "function": "divide",
+      "params": [ 1, 0 ],
+      "expected_exception": "ZeroDivisionError"
+    },
+    {
+      "name": "sum array",
+      "function": "sum_array",
+      "params": [ [ 1, 2, 3, 4, 5 ] ],
+      "expected": 15
+    },
+    {
+      "name": "sort ascending",
+      "function": "sort_ascending",
+      "params": [ [ 3, 1, 2 ] ],
+      "expected": [ 1, 2, 3 ]
+    }
+  ]
+}
+
+
+
+

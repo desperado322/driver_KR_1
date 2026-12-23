@@ -1,0 +1,61 @@
+{
+  "source_file": "C:\\Users\\vapcbuild\\source\\repos\\kr_1\\kr_1\\module.py",
+  "test_file": "C:\\Users\\vapcbuild\\source\\repos\\kr_1\\kr_1\\tests.json",
+  "elapsed_ms": 0.1,
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "name": "add 2+3",
+      "function": "add",
+      "status": "passed",
+      "expected": "5",
+      "actual": "5",
+      "elapsed_ms": 0.03
+    },
+    {
+      "name": "add -10+5",
+      "function": "add",
+      "status": "passed",
+      "expected": "-5",
+      "actual": "-5",
+      "elapsed_ms": 0.01
+    },
+    {
+      "name": "divide 10/4",
+      "function": "divide",
+      "status": "passed",
+      "expected": "2.5",
+      "actual": "2.5",
+      "elapsed_ms": 0.01
+    },
+    {
+      "name": "div by zero",
+      "function": "divide",
+      "status": "passed",
+      "expected": "<raises ZeroDivisionError>",
+      "actual": "<raised ZeroDivisionError>",
+      "elapsed_ms": 0.01
+    },
+    {
+      "name": "sum array",
+      "function": "sum_array",
+      "status": "passed",
+      "expected": "15",
+      "actual": "15",
+      "elapsed_ms": 0.01
+    },
+    {
+      "name": "sort ascending",
+      "function": "sort_ascending",
+      "status": "passed",
+      "expected": "[1, 2, 3]",
+      "actual": "[1, 2, 3]",
+      "elapsed_ms": 0.02
+    }
+  ]
+}
